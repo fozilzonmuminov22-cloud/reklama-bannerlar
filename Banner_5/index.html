@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Before / After Promo Banner — Namuna</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <section class="ba-banner">
+    <div class="ba-header">
+      <span class="ba-badge">✨ REAL NATIJA</span>
+      <h1>Oldin va Keyin: farqni o‘zingiz ko‘ring</h1>
+      <p>Chiziqni chapga yoki o‘ngga surib, ishlov berish va tartibga keltirishdan oldingi hamda keyingi holatni solishtiring.</p>
+    </div>
+
+    <div class="ba-stage" id="baStage">
+      <!-- Keyingi (yaxshilangan) holat — to‘liq fon -->
+      <div class="ba-layer ba-after">
+        <span class="layer-tag tag-after">KEYIN</span>
+        <div class="preview-card after-card">
+          <div class="preview-top">
+            <span class="dot green"></span>
+            <span>Yangi tartibli sahifa va aniq taklif</span>
+          </div>
+          <h2>Kuniga 15+ yangi murojaat</h2>
+          <p>Aniq sarlavha, ishonch uyg‘otuvchi dalillar va bir bosishda bog‘lanish tugmasi.</p>
+          <div class="metric-pill">+240% konversiya</div>
+        </div>
+      </div>
+
+      <!-- Oldingi holat — surma chiziq orqali kesiladi -->
+      <div class="ba-layer ba-before" id="baBefore">
+        <span class="layer-tag tag-before">OLDIN</span>
+        <div class="preview-card before-card">
+          <div class="preview-top">
+            <span class="dot gray"></span>
+            <span>Eski, tartibsiz ko‘rinish</span>
+          </div>
+          <h2>Mijozlar kam va noaniq</h2>
+          <p>Ma’lumotlar tarqoq, taklif ko‘zga tashlanmaydi va mijoz tez chiqib ketadi.</p>
+          <div class="metric-pill muted-pill">Past natija</div>
+        </div>
+      </div>
+
+      <!-- Surma chiziq va tutqich -->
+      <div class="ba-divider" id="baDivider">
+        <div class="ba-handle" aria-hidden="true">↔</div>
+      </div>
+    </div>
+
+    <input
+      type="range"
+      min="5"
+      max="95"
+      value="50"
+      id="baRange"
+      class="ba-range"
+      aria-label="Oldin va keyin holatini solishtirish"
+    />
+
+    <div class="ba-footer">
+      <a href="https://t.me/username" target="_blank" class="btn-cta">Menga ham shunday qilib bering</a>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

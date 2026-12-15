@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Card Promo Banner — Namuna</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <section class="product-banner">
+    <div class="product-visual">
+      <span class="product-badge" id="planBadge">🔥 ENG OMMABOP</span>
+      <div class="visual-box">
+        <span class="visual-tag" id="planTag">2GIS + PROFOIL</span>
+        <h2 id="planTitle">Pro Paket</h2>
+        <p id="planSubtitle">Mahalliy mijozlar oqimini tez oshirish uchun to‘liq tayyor yechim.</p>
+        <div class="price-row">
+          <span class="price-main" id="planPrice">$149</span>
+          <span class="price-old" id="planOldPrice">$210</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-details">
+      <span class="mini-label">PAKETNI TANLANG</span>
+      <h1>Mahalliy biznesingizga tayyor reklama paketi</h1>
+      <p class="desc">Kerakli tarifni tanlang — tarkibi va narxi darhol ko‘rinadi.</p>
+
+      <div class="plan-switcher" role="tablist" aria-label="Tariflar">
+        <button type="button" class="plan-btn" data-plan="start">Start</button>
+        <button type="button" class="plan-btn active" data-plan="pro">Pro</button>
+        <button type="button" class="plan-btn" data-plan="business">Biznes</button>
+      </div>
+
+      <ul class="feature-list" id="featureList"></ul>
+
+      <div class="product-actions">
+        <a href="https://t.me/username" target="_blank" class="btn-buy" id="buyLink">Ushbu paketni buyurtma qilish</a>
+        <span class="note-text">Tezkor ulanish va bepul dastlabki ko‘rik</span>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

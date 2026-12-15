@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Countdown Promo Banner — Namuna</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <section class="countdown-banner">
+    <div class="countdown-top">
+      <span class="countdown-badge">⏳ CHEKLANGAN TAKLIF</span>
+      <span class="countdown-status">Aksiya yakunlanishiga qoldi:</span>
+    </div>
+
+    <h1>Yangi o‘quv guruhiga yozilishda 30% chegirma</h1>
+    <p>Joylar soni cheklangan. Vaqt tugaguncha ro‘yxatdan o‘ting va birinchi oy uchun maxsus narxni mahkamlab qo‘ying.</p>
+
+    <div class="timer-grid" aria-label="Teskari sanoq taymeri">
+      <div class="time-box">
+        <span class="time-value" id="days">03</span>
+        <span class="time-label">Kun</span>
+      </div>
+      <div class="time-box">
+        <span class="time-value" id="hours">00</span>
+        <span class="time-label">Soat</span>
+      </div>
+      <div class="time-box">
+        <span class="time-value" id="minutes">00</span>
+        <span class="time-label">Daqiqa</span>
+      </div>
+      <div class="time-box">
+        <span class="time-value" id="seconds">00</span>
+        <span class="time-label">Soniya</span>
+      </div>
+    </div>
+
+    <div class="countdown-actions">
+      <a href="https://t.me/username" target="_blank" class="btn-primary">Chegirmani olish</a>
+      <button type="button" class="btn-secondary" id="resetTimerBtn">Taymerni yangilash</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

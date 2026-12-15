@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Video Promo Banner — Namuna</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <section class="video-banner">
+    <!-- Fon videosi -->
+    <video id="promoVideo" class="bg-video" autoplay muted loop playsinline>
+      <source src="https://assets.mixkit.co/videos/41514/41514-720.mp4" type="video/mp4" />
+      Brauzeringiz videoni qo‘llab-quvvatlamaydi.
+    </video>
+
+    <!-- Qoraytirilgan qatlam (matnlar aniq ko‘rinishi uchun) -->
+    <div class="video-overlay"></div>
+
+    <!-- Banner ustidagi asosiy kontent -->
+    <div class="video-content">
+      <span class="video-badge">🎬 JONLI TAQDIMOT</span>
+      <h1>Zamonaviy kasb yoki til o‘rganishni bugunoq boshlang</h1>
+      <p>Amaliy mashg‘ulotlar, kuchli muhit va real natija. Bepul sinov darsiga yoziling va o‘zingiz ko‘ring.</p>
+
+      <div class="video-actions">
+        <a href="https://t.me/username" target="_blank" class="btn-cta">Joy band qilish</a>
+        <button type="button" class="btn-control" id="togglePlayBtn">⏸ Pauza</button>
+        <button type="button" class="btn-control" id="toggleMuteBtn">🔇 Ovozni yoqish</button>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

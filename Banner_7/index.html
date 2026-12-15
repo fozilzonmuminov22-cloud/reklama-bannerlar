@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz Promo Banner — Namuna</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <section class="quiz-banner">
+    <div class="quiz-header">
+      <span class="quiz-badge">🎯 QISQA SO‘ROVNOMA</span>
+      <span class="quiz-progress" id="quizProgress">1 / 2 savol</span>
+    </div>
+
+    <div id="quizStepArea">
+      <h1 id="quizQuestion">Biznesingizga hozir nima ko‘proq kerak?</h1>
+      <p class="quiz-sub">2 ta qisqa javob — va sizga mos reklama banneri yechimini ko‘rsatamiz.</p>
+      <div class="quiz-options" id="quizOptions"></div>
+    </div>
+
+    <div class="quiz-result hidden" id="quizResultArea">
+      <span class="result-tag">SIZ UCHUN TAVSIYA</span>
+      <h2 id="resultTitle">Tayyor reklama banneri + 2GIS profil</h2>
+      <p id="resultDesc">Mijozlarni tez jalb qilish uchun eng mos format tanlandi.</p>
+      <div class="result-actions">
+        <a href="https://t.me/username" target="_blank" class="btn-primary">Taklifni olish</a>
+        <button type="button" class="btn-secondary" id="restartQuizBtn">Qayta boshlash</button>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Split Promo Banner — Пример</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <section class="split-banner">
+    <div class="split-content">
+      <span class="split-badge">СПЕЦИАЛЬНОЕ ПРЕДЛОЖЕНИЕ</span>
+      <h1>Запишитесь на пробное занятие со скидкой 25%</h1>
+      <p>Практические занятия в небольших группах, понятная программа и поддержка преподавателя на каждом этапе. Подходит как новичкам, так и тем, кто хочет улучшить результат.</p>
+
+      <ul class="split-features">
+        <li>✓ Бесплатная вводная консультация</li>
+        <li>✓ Удобное расписание — утром или вечером</li>
+        <li>✓ Сертификат по завершении курса</li>
+      </ul>
+
+      <div class="split-actions">
+        <a href="https://t.me/username" target="_blank" class="btn-main">Записаться в Telegram</a>
+        <button type="button" class="btn-outline" id="toggleDetailsBtn">Условия акции</button>
+      </div>
+
+      <div class="split-extra" id="promoDetails" hidden>
+        Скидка 25% действует при оформлении заявки до конца недели и распространяется на первый месяц обучения.
+      </div>
+    </div>
+
+    <div class="split-visual">
+      <div class="visual-card">
+        <span class="visual-tag">ВЫБОР СТУДЕНТОВ</span>
+        <div class="visual-stat">4.9 ★</div>
+        <p class="visual-caption">Средняя оценка учеников по итогам последнего потока</p>
+        <div class="visual-pill">Места в группе ограничены</div>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
