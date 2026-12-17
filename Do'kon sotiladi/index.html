@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Do‘konning yarmi ijaraga beriladi — THAY</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <button type="button" class="admin-trigger" id="openAdminBtn">Tahrirlash</button>
+
+    <main class="page-shell">
+        <section class="banner-card" aria-label="Ijara banneri">
+            <header class="top-header">
+                <div class="headline-yellow" id="viewHeadlineTop">YO‘L YUZIDA</div>
+                <div class="headline-orange-pill" id="viewHeadlineMid">DO‘KONNING YARMI</div>
+                <div class="headline-white" id="viewHeadlineBot">IJARAGA BERILADI!</div>
+                <div>
+                    <span class="sub-badge" id="viewBadge">YANGI SERGELI — BIRINCHI LINIYA</span>
+                </div>
+            </header>
+
+            <div class="photo-stage" id="photoStage">
+                <img id="viewPhoto" src="rasm/reklama_Do'kon.webp" alt="Do‘kon rasmi" />
+            </div>
+
+            <section class="info-section">
+                <div class="info-grid">
+                    <div class="info-box">
+                        <div class="info-icon">📐</div>
+                        <div>
+                            <div class="info-title" id="viewArea">Maydoni: ___ kv.m</div>
+                            <div class="info-sub" id="viewAreaNote">(Kelishiladi)</div>
+                        </div>
+                    </div>
+
+                    <div class="info-box">
+                        <div class="info-icon">🏷️</div>
+                        <div>
+                            <div class="info-title" id="viewPriceTitle">Narxi:</div>
+                            <div class="info-sub" id="viewPrice">Kelishilgan narxda</div>
+                        </div>
+                    </div>
+
+                    <div class="info-box">
+                        <div class="info-icon">🚗</div>
+                        <div>
+                            <div class="info-title">Mo‘ljal:</div>
+                            <div class="info-sub" id="viewLandmark">BYD Sergeli avtosaloni yonida</div>
+                        </div>
+                    </div>
+
+                    <div class="info-box">
+                        <div class="info-icon">👥</div>
+                        <div>
+                            <div class="info-title">Tayyor mijozlar oqimi</div>
+                            <div class="info-sub" id="viewTraffic">(Ishlab turgan Market ichida)</div>
+                        </div>
+                    </div>
+
+                    <div class="info-box">
+                        <div class="info-icon">🅿️</div>
+                        <div>
+                            <div class="info-title" id="viewParkingTitle">Avtoturargoh mavjud</div>
+                            <div class="info-sub" id="viewParkingSub">Konditsioner &amp; Sharoitlar</div>
+                        </div>
+                    </div>
+
+                    <div class="info-box">
+                        <div class="info-icon">📍</div>
+                        <div>
+                            <div class="info-title">Joylashuv:</div>
+                            <div class="info-sub" id="viewLocation">THAY yo‘l yuzi, Yangi Sergeli ko‘prigi yaqinida</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bottom-bar">
+                    <a class="map-btn" id="viewMapLink" href="https://www.google.com/maps/search/?api=1&query=41.24393,69.2242522" target="_blank" rel="noopener noreferrer">
+                        <span class="map-icon">🗺️</span>
+                        <span>
+                            <strong>Xaritada ko‘rish</strong><br />
+                            <small>(Google / Yandex Maps)</small>
+                        </span>
+                    </a>
+
+                    <div class="contact-box">
+                        <a class="contact-line" id="viewPhoneLink" href="tel:+998901234567">ALOQA: +998 (__) ___-__-__</a>
+                        <div class="contact-tg" id="viewTelegram">Telegram: @________</div>
+                    </div>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <div class="modal-backdrop" id="adminModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-panel">
+            <div class="modal-top">
+                <h2 class="modal-title" id="modalTitle">Banner ma’lumotlari</h2>
+                <button type="button" class="close-btn" id="closeAdminBtn" aria-label="Yopish">&times;</button>
+            </div>
+
+            <div class="tabs">
+                <button type="button" class="tab-btn active" id="tabEditBtn">Ma’lumotni o‘zgartirish</button>
+                <button type="button" class="tab-btn" id="tabHistoryBtn">Tarix (Eski ma’lumotlar)</button>
+            </div>
+
+            <form id="editForm">
+                <div class="form-group">
+                    <label for="inputPhotoFile">Rasm yuklash (telefon yoki kompyuterdan)</label>
+                    <input type="file" id="inputPhotoFile" accept="image/*" />
+                </div>
+
+                <div class="form-group">
+                    <label for="inputPhotoUrl">Yoki rasm manzili (URL / fayl yo‘li)</label>
+                    <input type="text" id="inputPhotoUrl" placeholder="rasm/reklama_Do'kon.webp yoki https://..." />
+                </div>
+
+                <div class="form-group">
+                    <label for="inputArea">Maydoni (masalan: 45 kv.m)</label>
+                    <input type="text" id="inputArea" placeholder="___ kv.m" />
+                </div>
+
+                <div class="form-group">
+                    <label for="inputAreaNote">Maydon izohi</label>
+                    <input type="text" id="inputAreaNote" placeholder="(Kelishiladi)" />
+                </div>
+
+                <div class="form-group">
+                    <label for="inputPrice">Narxi</label>
+                    <input type="text" id="inputPrice" placeholder="Kelishilgan narxda" />
+                </div>
+
+                <div class="form-group">
+                    <label for="inputPhone">Telefon raqami</label>
+                    <input type="text" id="inputPhone" placeholder="+998 90 123 45 67" />
+                </div>
+
+                <div class="form-group">
+                    <label for="inputTelegram">Telegram</label>
+                    <input type="text" id="inputTelegram" placeholder="@username" />
+                </div>
+
+                <div class="form-group">
+                    <label for="inputLandmark">Mo‘ljal</label>
+                    <input type="text" id="inputLandmark" placeholder="BYD Sergeli avtosaloni yonida" />
+                </div>
+
+                <div class="form-group">
+                    <label for="inputLocation">Joylashuv</label>
+                    <input type="text" id="inputLocation" placeholder="THAY yo‘l yuzi..." />
+                </div>
+
+                <div class="form-group">
+                    <label for="inputMapUrl">Xarita havolasi (Google yoki Yandex Maps)</label>
+                    <input type="text" id="inputMapUrl" placeholder="https://..." />
+                </div>
+
+                <div class="modal-actions">
+                    <button type="submit" class="btn-save">Saqlash</button>
+                    <button type="button" class="btn-archive" id="saveSnapshotBtn">Eski ma’lumotni saqlash</button>
+                    <button type="button" class="btn-reset" id="resetDefaultBtn">Asl holat</button>
+                </div>
+            </form>
+
+            <div class="history-panel" id="historyPanel">
+                <div id="historyListContainer"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

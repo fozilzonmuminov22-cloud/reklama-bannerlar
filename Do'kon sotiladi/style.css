@@ -1,0 +1,377 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #eef1f5;
+    color: #16181d;
+    min-height: 100vh;
+    padding: 20px 12px 40px;
+}
+
+.admin-trigger {
+    position: fixed;
+    top: 16px;
+    right: 16px;
+    z-index: 50;
+    background: #16181d;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 16px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.admin-trigger:hover {
+    background: #2b303a;
+}
+
+.page-shell {
+    max-width: 540px;
+    margin: 0 auto;
+}
+
+.banner-card {
+    background: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.top-header {
+    background: #1f2937;
+    color: #ffffff;
+    text-align: center;
+    padding: 18px 16px 20px;
+}
+
+.headline-yellow {
+    color: #facc15;
+    font-size: 22px;
+    font-weight: 900;
+    letter-spacing: 0.5px;
+    margin-bottom: 6px;
+}
+
+.headline-orange-pill {
+    display: inline-block;
+    background: #f97316;
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 900;
+    padding: 6px 16px;
+    border-radius: 8px;
+    margin-bottom: 6px;
+}
+
+.headline-white {
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 900;
+    margin-bottom: 10px;
+}
+
+.sub-badge {
+    display: inline-block;
+    background: #f97316;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 5px 12px;
+    border-radius: 999px;
+}
+
+.photo-stage {
+    width: 100%;
+    border-top: 3px solid #facc15;
+    border-bottom: 3px solid #facc15;
+    background: #111827;
+}
+
+.photo-stage img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.info-section {
+    padding: 16px;
+    background: #f8fafc;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.info-box {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 10px 12px;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.info-icon {
+    font-size: 20px;
+    line-height: 1.2;
+}
+
+.info-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 2px;
+}
+
+.info-sub {
+    font-size: 12px;
+    color: #475569;
+    line-height: 1.35;
+}
+
+.bottom-bar {
+    display: grid;
+    grid-template-columns: 1fr 1.25fr;
+    gap: 10px;
+}
+
+.map-btn {
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 10px 12px;
+    color: #0f172a;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+}
+
+.map-icon {
+    font-size: 20px;
+}
+
+.contact-box {
+    background: #facc15;
+    border-radius: 10px;
+    padding: 10px 12px;
+    color: #111827;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.contact-line {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 800;
+    margin-bottom: 3px;
+    color: #111827;
+    text-decoration: none;
+}
+
+.contact-line:hover {
+    text-decoration: underline;
+}
+
+.contact-tg {
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* Modal oyna */
+.modal-backdrop {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(15, 23, 42, 0.65);
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+}
+
+.modal-backdrop.open {
+    display: flex;
+}
+
+.modal-panel {
+    position: relative;
+    z-index: 1001;
+    width: 100%;
+    max-width: 500px;
+    max-height: 88vh;
+    overflow-y: auto;
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+}
+
+.modal-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 14px;
+}
+
+.modal-title {
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.close-btn {
+    background: #f1f5f9;
+    border: none;
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    font-size: 22px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.tab-btn {
+    flex: 1;
+    padding: 9px 10px;
+    border: 1px solid #cbd5e1;
+    background: #f8fafc;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.tab-btn.active {
+    background: #1f2937;
+    color: #ffffff;
+    border-color: #1f2937;
+}
+
+.form-group {
+    margin-bottom: 12px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 5px;
+    color: #1e293b;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 9px 11px;
+    border: 1px solid #94a3b8;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #0f172a;
+    background: #ffffff;
+}
+
+.modal-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.btn-save {
+    flex: 1 1 100%;
+    background: #16a34a;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 11px 14px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.btn-archive {
+    flex: 1;
+    background: #1f2937;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 11px 12px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.btn-archive:hover {
+    background: #374151;
+}
+
+.btn-reset {
+    background: #e2e8f0;
+    color: #0f172a;
+    border: none;
+    border-radius: 8px;
+    padding: 11px 14px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.history-panel {
+    display: none;
+}
+
+.history-item {
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 12px;
+    margin-bottom: 10px;
+    background: #f8fafc;
+}
+
+.history-meta {
+    font-size: 12px;
+    color: #64748b;
+    margin-bottom: 6px;
+}
+
+.history-summary {
+    font-size: 13px;
+    line-height: 1.45;
+    margin-bottom: 8px;
+}
+
+.restore-btn {
+    background: #1f2937;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 10px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+@media (max-width: 520px) {
+    .info-grid,
+    .bottom-bar {
+        grid-template-columns: 1fr;
+    }
+}
